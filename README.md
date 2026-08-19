@@ -6,9 +6,9 @@ semidefinite program. Built for the Alice & Bob challenge at
 (April 2025). The challenge spanned generating Wigner functions for known states,
 inverting them to recover density matrices, and handling measurement noise.
 
-> **Team project.** Built by a four-person team (Team ABC). This is my copy of our team
-> repository ([bpatel1121/YQuantum-ABCs-2025](https://github.com/bpatel1121/YQuantum-ABCs-2025)),
-> mirrored with full commit history so authorship stays visible.
+> **Team project.** Built by a four-person team (Team ABC). This is my mirror of our team
+> repository.
+> Mirrored with full commit history so authorship stays visible.
 
 The code is exactly as written during the hackathon — not cleaned up or corrected
 afterward, since the point of a 24-hour build is what you got working in 24 hours. The
